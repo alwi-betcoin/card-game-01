@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOONFALL DUEL — a day/night card duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage" class="phase-day">
+  <div id="big-moon"></div>
+  <div id="layout">
+    <div class="hero-bar" id="enemy-bar"></div>
+    <div id="middle">
+      <aside class="panel" id="dial-panel">
+        <div id="dial">
+          <div id="dial-ring"></div>
+          <div id="dial-labels"></div>
+          <div id="dial-core"></div>
+        </div>
+        <div class="rules">
+          <div class="r-title">HOW THE MOON RULES</div>
+          <b>1.</b> Every card has a <b>☀ Day</b> and <b>☾ Night</b> strength — the glowing one fights.<br>
+          <b>2.</b> Play into <b>3 lanes</b>; the Keeper answers, then all lanes clash.<br>
+          <b>3.</b> The dial turns each round. <b>Timing beats size:</b> hold the wolf for nightfall.
+        </div>
+      </aside>
+      <section id="lanes" aria-label="Three duel lanes"></section>
+      <aside class="panel" id="log-panel">
+        <div class="r-title">📜 BATTLE LOG</div>
+        <div id="battle-log"></div>
+        <div id="hint"></div>
+      </aside>
+    </div>
+    <div class="hero-bar" id="player-bar"></div>
+    <div id="bottom">
+      <section id="hand" aria-label="Your hand"></section>
+      <div id="controls">
+        <button id="end-turn">⚔ End Turn</button>
+        <div class="keys-note">Keys 1-7 pick a card<br>A / S / D play a lane<br>Space clash · R restart · M mute</div>
+      </div>
+    </div>
+  </div>
+  <div class="overlay" id="overlay" style="display:none"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
